@@ -4,17 +4,17 @@
   "plugins": [
     {
       "apiVersion": "1.0",
-      "package": "https://github.com/pauloslash/pipepipe-plugin-aniyomi/releases/download/v0.1.5/aniyomi-6.ppp",
-      "sha256": "497f481b45c9f0d3b48f8af185f1d5e66c2f055fe88a16dbd8e1eebdc8807a32",
-      "signature": "iZx7LTA/BWIPFa3wDlIbWjaRMKy/SLL6dGmulIzraVzy1x6BOPNGths5TmZp4jA/R+593rkujATXxHn+FjH5Aw==",
+      "package": "https://github.com/pauloslash/pipepipe-plugin-aniyomi/releases/download/v0.1.6/aniyomi-7.ppp",
+      "sha256": "e65326d338bffb105045fe1009b206d67926c9234ad69bc671859062777c310f",
+      "signature": "TXcImWUroboKi1OMjQlgcKfdvyFp2tea5Q+015sHo0vqcuzAOpZC62zMULZeCRjjbka0Km2QiYO5ouHbsDIjCg==",
       "nsfw": false,
       "pluginId": "io.github.pauloslash.aniyomi",
       "author": "pauloslash",
       "name": "Aniyomi",
       "description": "Animes e vídeos das extensões do Aniyomi, sem precisar do app Aniyomi.",
       "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
-      "versionName": "0.1.5",
-      "versionCode": 6
+      "versionName": "0.1.6",
+      "versionCode": 7
     },
     {
       "apiVersion": "1.0",
