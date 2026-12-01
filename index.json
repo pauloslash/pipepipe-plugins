@@ -4,31 +4,31 @@
   "plugins": [
     {
       "apiVersion": "1.0",
-      "package": "https://github.com/pauloslash/pipepipe-plugin-aniyomi/releases/download/v0.1.7/aniyomi-8.ppp",
-      "sha256": "aefb64004b601f89e5b20aeb90ec07c8d7dc5a43b08e33f4c671556121c69e4d",
-      "signature": "4Gq6W3dGYJR2qPDUOFEtDh4ES122Bzu8b6M1KEQ7W2jQxc7DNS1/ZKcmiAcZRAg5iBGXoB+yCg2qFozo3cAIAQ==",
+      "package": "https://github.com/pauloslash/pipepipe-plugin-aniyomi/releases/download/v0.1.8/aniyomi-9.ppp",
+      "sha256": "f804891eaf134fa7590245b4999c19716c78eecbc14478c392867126c1b27e7e",
+      "signature": "hui6tQsMUz/XKBq0X6aLN214p6u4h3P5Ha/e5O9jM2Ms0uS4W+T7ZQ42o3tvtRnW8IEmLazFF1NrcozSWnF/BA==",
       "nsfw": false,
       "pluginId": "io.github.pauloslash.aniyomi",
       "author": "pauloslash",
       "name": "Aniyomi",
       "description": "Animes e vídeos das extensões do Aniyomi, sem precisar do app Aniyomi.",
       "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
-      "versionName": "0.1.7",
-      "versionCode": 8
+      "versionName": "0.1.8",
+      "versionCode": 9
     },
     {
       "apiVersion": "1.0",
-      "package": "https://github.com/pauloslash/pipepipe-plugin-telegram/releases/download/v1.0.5/telegram-6.ppp",
-      "sha256": "982b155f6cfc96522325b3f93cb81084e42acf37723f5794aaca6691d91aa65e",
-      "signature": "QEIdocWtl067e1B2PIZjJkHrDZeSplEpltlZIsETObkf3axCnpe6tZm/1VNA0lkSnTuQrhXKzrsu/4v+bNOqDA==",
+      "package": "https://github.com/pauloslash/pipepipe-plugin-telegram/releases/download/v1.0.6/telegram-7.ppp",
+      "sha256": "b7554b86878b3b141ddd7d1eccb7fed97afe760aa60ad7af3c28cd027250f2c4",
+      "signature": "IFYjdoVxkKr8nel1B5ypizVdSOgG+XznNYdyGWaHY7GrOTOF9tsNi5LEV1n+GkihI3yNm2k9+DnAZz0Es+Z4CA==",
       "nsfw": false,
       "pluginId": "io.github.pauloslash.telegram",
       "author": "pauloslash",
       "name": "Telegram",
       "description": "Vídeos dos seus canais e grupos do Telegram, direto da sua conta (TDLib, sem servidor). Na primeira vez baixa a TDLib (~8 MB). Precisa do api_id e api_hash de my.telegram.org.",
       "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
-      "versionName": "1.0.5",
-      "versionCode": 6
+      "versionName": "1.0.6",
+      "versionCode": 7
     }
   ]
 }
