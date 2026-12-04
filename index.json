@@ -33,13 +33,13 @@
     {
       "pluginId": "io.github.pauloslash.meusanimes",
       "name": "Meus Animes Blog",
-      "versionCode": 3,
-      "versionName": "1.3",
+      "versionCode": 4,
+      "versionName": "1.4",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.3/meusanimes-3.ppp",
-      "sha256": "f26b5fe892128f1cfd25da4a9003472da85846120c7020994ce6c907e6b02092",
-      "signature": "J1LeuBhk6ncRVpBc+8aPV9RiaZe+138hERKGel/oOfLBsED2n3KhnGzOezM5UHITToNv/AFDCRmSQI/Qc9lRDg==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.4/meusanimes-4.ppp",
+      "sha256": "5b0559ec3c01e1779acd625bf82867c04769975b27e94502aa12f08af6780ab3",
+      "signature": "IdyQL3k0aabM5E/p76Dze4K5JEZMS6guTDeO7dS1iODgAr2fG3k4qeUvnm6fQT2B2SPuEQvMS1kN8YhwKzZbBQ==",
       "publicKey": "3muo0bHQPzH26rHsaGPojHig29gdDP7vum/GvwQzBWk=",
       "description": "Animes dublados e legendados do Meus Animes Blog (meusanimes.blog).",
       "nsfw": false
