@@ -15,6 +15,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Rede Canais - Filmes (https://www18.redecanais.in) · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "io.github.pauloslash.meusanimes",
+      "name": "Meus Animes Blog",
+      "versionCode": 17,
+      "versionName": "1.17",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.17/meusanimes-17.ppp",
+      "sha256": "44c1c2cc918c87f4d7ad99cef355757d43e51ccbcb2a3740a7076a5c889ae9d5",
+      "signature": "iU7YgUytpP2VPvW9OffG+KSMvCtq54I+SaEhy1vNGhk0zSzcLfKnaFfslpbqI8sKl/l3h1QqlgUepHES3qwKAA==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Animes dublados e legendados do Meus Animes Blog (meusanimes.blog).",
+      "nsfw": false
     }
   ]
 }
