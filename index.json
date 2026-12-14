@@ -71,6 +71,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Overflix (https://www.overflix.garden) · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "extsmith.ptbr.xvideos",
+      "name": "XVideos",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "ExtSmith",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/xvideos-v1.1/xvideos-1.ppp",
+      "sha256": "1a70f03e89bcf8e0062155affc0e1e8b41c47ccb721bc480ce4d65bf4a29e2f6",
+      "signature": "iwZm0jBYnLL8Wy0NEa4DVWy8YOX4aTTE6dv4S5UjiZdSU9LbKyW4Ep5UFkLYIU+/kuB5/zb51nX7/z9a0o/KAQ==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "XVideos (https://www.xvideos.com) · ExtSmith",
+      "nsfw": true
     }
   ]
 }
