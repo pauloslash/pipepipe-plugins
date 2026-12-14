@@ -1,6 +1,6 @@
 {
   "formatVersion": 1,
-  "name": "Default",
+  "name": "pauloslash",
   "plugins": [
     {
       "pluginId": "extsmith.en.redecanaisfilmes",
@@ -57,6 +57,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "versionName": "1.3.0",
       "versionCode": 13
+    },
+    {
+      "pluginId": "extsmith.ptbr.overflix",
+      "name": "Overflix",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.1/overflix-1.ppp",
+      "sha256": "389e4b2b23cbc70b736517ad68ed1e98b53004741f0ed39b9637f411d1ecfb4b",
+      "signature": "rpLMYWFJk7wRxjRvRCSYQfNvS8fpA7Hf6DJDoHGOsLuqPshUyfgR1pBjZz3dUaLi+6CUFpUtCpwGTPdJm0ZNAA==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Overflix (https://www.overflix.garden) · ExtSmith",
+      "nsfw": false
     }
   ]
 }
