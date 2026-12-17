@@ -61,13 +61,13 @@
     {
       "pluginId": "extsmith.ptbr.overflix",
       "name": "Overflix",
-      "versionCode": 7,
-      "versionName": "1.7",
+      "versionCode": 8,
+      "versionName": "1.8",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.7/overflix-7.ppp",
-      "sha256": "228aa27f51ca2f6349959be3ae6382efdfec9a273b5496c329b4b8507be57bd6",
-      "signature": "wDxMefB/UsD0yQsrf7tYb2qlqxFP1bMfwQ3FdxZqGejSgVWgTJG0r3ilT5slM3lhXKrDZvOVM+7mMqs/VS9xBw==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.8/overflix-8.ppp",
+      "sha256": "d080d6e48386b95b64dcfdeee84568bd8b6077f26a73f1f05c1944142f7ab2e0",
+      "signature": "i46IGXtAkZx1ELKYrJN9fWhF6IeqV+wGalp75ram3Bh7uwUa6G3ILRE4L0e+GLYcXlYSFR+Ck8BRBNxFbLYnDg==",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Overflix (https://www.overflix.garden) · ExtSmith",
       "nsfw": false
