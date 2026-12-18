@@ -5,13 +5,13 @@
     {
       "pluginId": "extsmith.en.redecanaisfilmes",
       "name": "Rede Canais - Filmes",
-      "versionCode": 5,
-      "versionName": "1.5",
+      "versionCode": 6,
+      "versionName": "1.6",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/redecanaisfilmes-v1.5/redecanaisfilmes-5.ppp",
-      "sha256": "584eb63b983698feb487120a392324e8f9843f8da47f9d3bd11435403661d63a",
-      "signature": "frNWIN4ppkEcvpc8roUWO3x8bQDAZCWIjggKvr+V/kH+XyUWVhz5p4K27XJNNxYW9g/5W/nJgt758qun4nD2Dg==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/redecanaisfilmes-v1.6/redecanaisfilmes-6.ppp",
+      "sha256": "beb8868b5661fd0a4cab97f329f31109391861ff81f3401caaa192922579b767",
+      "signature": "2LCQ5bYJ5O4FQ75VqVhc2fVpMRFfhMLwAR/U1/TbcWDer/cp/jPWZMUXs4BiBbmkug/ycKT6f0TpM3+fBDeeDQ==",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Rede Canais - Filmes (https://www18.redecanais.in) · ExtSmith",
       "nsfw": false
