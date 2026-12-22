@@ -71,6 +71,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Overflix (https://www.overflix.garden) · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "extsmith.ptbr.plutotv",
+      "name": "Pluto TV",
+      "versionCode": 1,
+      "versionName": "1.1",
+      "apiVersion": "1.0",
+      "author": "ExtSmith",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/plutotv-v1.1/plutotv-1.ppp",
+      "sha256": "ea166f668459cfa5238d71de0054830011046b157f6b6299bdb22df85a60792a",
+      "signature": "/CWfmX8MqSrU4bK1NvTGZXIg+YB0I4F4x4chKAT9lhJQ3YpWPBhn3lrZWmvmWbNinEixX76s87mbhqjLRppIBQ==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Pluto TV (https://pluto.tv) · ExtSmith",
+      "nsfw": false
     }
   ]
 }
