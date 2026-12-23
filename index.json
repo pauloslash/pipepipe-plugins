@@ -75,13 +75,13 @@
     {
       "pluginId": "extsmith.ptbr.plutotv",
       "name": "Pluto TV",
-      "versionCode": 6,
-      "versionName": "1.6",
+      "versionCode": 7,
+      "versionName": "1.7",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/plutotv-v1.6/plutotv-6.ppp",
-      "sha256": "83a7503c11ba88283f475d771f47edabb7de46a4b87374f79f3a77efe9be4215",
-      "signature": "CjdSH9VWKHPX1f0DG9U3uc4GaSegI3TmuHalkGyPQ0tESwZX+MuYR3FZHLpfuzR6qdhOnlTb4ZSxX8gw4WP0Bw==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/plutotv-v1.7/plutotv-7.ppp",
+      "sha256": "0defc1a6f9092a77b30d85d720ef233e533f9bc68db376a5ed53a5632a33cb48",
+      "signature": "1XOU/3XP+EtQMCzayQLTRKgvWE2Ea75nhkPP1dTrWqwYdSQObbS63Uf+A4vrN+TWJ0+dy6PQv/W9KLJH+TC5DA==",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Pluto TV (https://pluto.tv) · ExtSmith",
       "nsfw": false
