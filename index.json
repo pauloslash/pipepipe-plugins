@@ -61,15 +61,15 @@
     {
       "pluginId": "extsmith.ptbr.overflix",
       "name": "Overflix",
-      "versionCode": 12,
-      "versionName": "1.12",
+      "versionCode": 13,
+      "versionName": "1.13",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.12/overflix-12.ppp",
-      "sha256": "570cd03d68032b97a3248142a5a84d32bb6dfccbdf2e3b35e3874ee5d4c9531f",
-      "signature": "CQ3qUNCjjxk0TaGOghf+3H42ze9Hra13McjsTHPDECPr+qtOSDD5U4nWgHZTDvfH+D4xpLiSmVwUchF6TEtnBQ==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.13/overflix-13.ppp",
+      "sha256": "03743ca547d614e23eea0c24a8968805b778f341679b22cb6220f04f4e05fc16",
+      "signature": "Zi+xDBiJw0sMAZl8xZB/wygqKvuFRv+bExMT/46Wtl1jQHScyxYS9xxMQPchjH6RdrkbUvjZaIScNWic+mtwDQ==",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
-      "description": "Overflix (https://www.overflix.garden) · ExtSmith",
+      "description": "Overflix (https://encontrei.me) · ExtSmith",
       "nsfw": false
     },
     {
