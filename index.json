@@ -46,17 +46,17 @@
     },
     {
       "apiVersion": "1.0",
-      "package": "https://github.com/pauloslash/pipepipe-plugin-telegram/releases/download/v1.4.1/telegram-15.ppp",
-      "sha256": "6db3b2412a2cd2a5f4cc2d496791ac87e9835438b0664dc886416dc7915cf519",
-      "signature": "Vmy3VkLmg/59gKyLvjFpfWFjOsGns3R+tTEj+sKCJ01xvv5hsqGjKhlyKMisf5RPLSjvT/HB3rHboTRIBWYGDg==",
+      "package": "https://github.com/pauloslash/pipepipe-plugin-telegram/releases/download/v1.5.0/telegram-16.ppp",
+      "sha256": "328add0645f716e1059970681c4d22f09cffb7a896c6a2b8a7d47f3d1b5a527f",
+      "signature": "nkxWINsl7q07jiu9zllbVB4IC5Dr8znloRHqH1FNrsqciiabHOYlSqElcDJLuHK2fTupO24sDhQHDHAL9YIiCQ==",
       "nsfw": false,
       "pluginId": "io.github.pauloslash.telegram",
       "author": "pauloslash",
       "name": "Telegram",
       "description": "Vídeos dos seus canais e grupos do Telegram, direto da sua conta (TDLib, sem servidor). Na primeira vez baixa a TDLib (~8 MB). Precisa do api_id e api_hash de my.telegram.org.",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
-      "versionName": "1.4.1",
-      "versionCode": 15
+      "versionName": "1.5.0",
+      "versionCode": 16
     },
     {
       "pluginId": "extsmith.ptbr.overflix",
