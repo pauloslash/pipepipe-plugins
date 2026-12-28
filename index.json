@@ -19,13 +19,13 @@
     {
       "pluginId": "io.github.pauloslash.meusanimes",
       "name": "Meus Animes Blog",
-      "versionCode": 34,
-      "versionName": "1.34",
+      "versionCode": 35,
+      "versionName": "1.35",
       "apiVersion": "1.0",
       "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.34/meusanimes-34.ppp",
-      "sha256": "2be148f977f122453a63059a9a67db90b3b0542d6371c77627ba6ba04ef878c9",
-      "signature": "knkUhYbNXyPRQC8OaPGP2bst2x23AASsH3dJif3Lv+qCGcaBzTHvmd/MfrJMAR8kGkYoFBFD+AYvyc+hf/e8DA==",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.35/meusanimes-35.ppp",
+      "sha256": "6940cd67d211c39ef8d1e1b24a9f6aca47c4cd3741e2247ed277392dd2a8b8a9",
+      "signature": "KVUrNHx9ZKUyDhiZbysKyxZUk4XiMYYj8ubfPPZGBDyO/v7OgeUTeif9Ak9YBp6nn7nQE6NftG1AfaVXpAgQDg==",
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Meus Animes Blog · ExtSmith",
       "nsfw": false
