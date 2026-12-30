@@ -3,20 +3,6 @@
   "name": "pauloslash",
   "plugins": [
     {
-      "pluginId": "io.github.pauloslash.meusanimes",
-      "name": "Meus Animes Blog",
-      "versionCode": 37,
-      "versionName": "1.37",
-      "apiVersion": "1.0",
-      "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.37/meusanimes-37.ppp",
-      "sha256": "fef655d1ff073c1dae0858e3cc65965ec3361871fa4b0f8beb1ab52b0643a3a5",
-      "signature": "ofVnXTPkVj2aQFoqeJenxc08zcoH9jlIM94F77l82jnfxO1ceB22zhELQiqx6JL8u2PEAHAeItJUF7Fcq03VCw==",
-      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
-      "description": "Meus Animes Blog · ExtSmith",
-      "nsfw": false
-    },
-    {
       "apiVersion": "1.0",
       "package": "https://github.com/pauloslash/pipepipe-plugin-aniyomi/releases/download/v0.7.2/aniyomi-21.ppp",
       "sha256": "a8e02e285d6cf93da3ea9b5fac9428676ac601577ac1076cda2a204b58cd5db6",
