@@ -3,20 +3,6 @@
   "name": "pauloslash",
   "plugins": [
     {
-      "pluginId": "extsmith.en.redecanaisfilmes",
-      "name": "Rede Canais - Filmes",
-      "versionCode": 13,
-      "versionName": "1.13",
-      "apiVersion": "1.0",
-      "author": "pauloslash",
-      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/redecanaisfilmes-v1.13/redecanaisfilmes-13.ppp",
-      "sha256": "d73aeab4c07218bcc20a8683010a302d234da6448029db29f46b0980c56a2a37",
-      "signature": "9X17PsT2hq/X4WS8R2OkW9Yxx7QWgXnvo3ee1OkFu4yY0nws6w5cDCotNgkfU/GxzcmuI1t4E0/hxSRS4+g8Dg==",
-      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
-      "description": "Rede Canais - Filmes (https://www18.redecanais.in) · ExtSmith",
-      "nsfw": false
-    },
-    {
       "pluginId": "io.github.pauloslash.meusanimes",
       "name": "Meus Animes Blog",
       "versionCode": 37,
