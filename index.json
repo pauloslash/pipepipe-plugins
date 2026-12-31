@@ -71,6 +71,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Overflix (https://encontrei.me) · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "extsmith.en.redecanaisfilmes",
+      "name": "Rede Canais - Filmes",
+      "versionCode": 13,
+      "versionName": "1.13",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/redecanaisfilmes-v1.13/redecanaisfilmes-13.ppp",
+      "sha256": "3b970c19252b6cb55f5724b1e40951402ee72d828d90e47b92843220dda317b3",
+      "signature": "OEdiN3AVY9nfY5Ee1hcAtzg+B5MSwUXaZHJG50TbKQcBEOUxPQUdIWbF9zOtPShrpvn+tuQVaBWq3tdagsVbDw==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Rede Canais - Filmes (https://www18.redecanais.in) · ExtSmith",
+      "nsfw": false
     }
   ]
 }
