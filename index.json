@@ -43,6 +43,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Pluto TV (https://pluto.tv) · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "io.github.pauloslash.meusanimes",
+      "name": "Meus Animes Blog",
+      "versionCode": 37,
+      "versionName": "1.37",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/meusanimes-v1.37/meusanimes-37.ppp",
+      "sha256": "3c3979253ddde2284e12d65004e5368cd2bdecfec82447885547c99eb468ec85",
+      "signature": "KdMrIYwe6nk+G18zjJSHl8VNv/fPBzUB/EeTxoPvJN3RM4sPt1y0fbShYP5bWWZPcEBFzcQgqjndmduA/72QBw==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Meus Animes Blog · ExtSmith",
+      "nsfw": false
     }
   ]
 }
