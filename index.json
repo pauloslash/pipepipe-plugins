@@ -57,6 +57,20 @@
       "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
       "description": "Meus Animes Blog · ExtSmith",
       "nsfw": false
+    },
+    {
+      "pluginId": "extsmith.ptbr.overflix",
+      "name": "Overflix",
+      "versionCode": 16,
+      "versionName": "1.16",
+      "apiVersion": "1.0",
+      "author": "pauloslash",
+      "package": "https://github.com/pauloslash/pipepipe-plugins/releases/download/overflix-v1.16/overflix-16.ppp",
+      "sha256": "0200b526751edcb397f0cf68caff3cb528fb27eb01357c7e8b62c9bd3b274e74",
+      "signature": "ndpHO95G2ORYRF+l5AvuOXirUzlXPkrQ2PgnWTe5Vk8iqPVZA7MeU0fl94wCYcJWHgTZA2J/AQVNF/dJjbuXDw==",
+      "publicKey": "W8r9/WtNZ5eP/tLIuG3EKyuJI5sb4SINNIgnTypZwJM=",
+      "description": "Overflix (https://encontrei.me) · ExtSmith",
+      "nsfw": false
     }
   ]
 }
